@@ -1,3 +1,6 @@
+Backup your console first !  
+See instructions in links using hakchi dumper  
+
 With console in FEL mode:  
 ``sunxi-fel.exe -v -p write 0x2000 fes1.bin``  
 ``sunxi-fel.exe -v -p exe 0x2000``  
